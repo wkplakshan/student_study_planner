@@ -1,4 +1,5 @@
 import "package:flutter/material.dart";
+import "setplan.dart";
 
 
 class HomePage extends StatelessWidget{
@@ -79,7 +80,14 @@ class HomePage extends StatelessWidget{
                       Icon(Icons.arrow_forward,size:11)
                     ]
                   ),
-                  onPressed:(){}
+                  onPressed:(){
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder:(context) =>  SetPlanPage(),
+                      )
+                    );
+                  }
                 ),
               )
 
