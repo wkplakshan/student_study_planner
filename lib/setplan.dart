@@ -163,6 +163,8 @@ class SetPlanPageState extends State<SetPlanPage>{
                             setState((){
                               subject = _getSubjectName.text;
                               title = _gettitle.text;
+                              _getSubjectName.clear();
+                              _gettitle.clear();
                             });
                           }, child: Text("Create Your Study Plan")
                           )
@@ -201,7 +203,7 @@ class SetPlanPageState extends State<SetPlanPage>{
                           )
                           ),
                         Text(
-                          "Duration: $_selectmin",
+                          "Duration: ${_selectmin.round()}",
                           style:TextStyle(
                             fontWeight:FontWeight.bold,
                             color:Colors.blueGrey
