@@ -8,8 +8,15 @@ class HomePage extends StatelessWidget{
   Widget build(BuildContext context) {
     return Scaffold(
       appBar:AppBar(
+        backgroundColor:Colors.blue,
         title:Center(
-          child:Text("Study Mate")
+          child:Text(
+            "Study Mate",
+            style:TextStyle(
+              color:Colors.white,
+              fontWeight:FontWeight.bold,
+            )
+            )
         )
         
       ),
